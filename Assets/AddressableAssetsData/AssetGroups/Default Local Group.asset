@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: 15e24074c2a94424497a89ceafe7e178
+  m_SerializeEntries:
+  - m_GUID: 3cfc2aa25080e76439aa4692ce7238b8
+    m_Address: Assets/Prefabs/Builds/Build 1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ea4b3c3eec1ad248b4ddf3be71d543f
+    m_Address: Assets/Prefabs/CellView.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d2d816e89e234e43a36fb40b1ae2c97
+    m_Address: Assets/Prefabs/BuildView.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 929d7424997a91b46a55314f32ed08c3
+    m_Address: Assets/Prefabs/Builds/Build 3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab2d5a0b2c6b74948aa355cbeb6885fc
+    m_Address: Assets/Prefabs/Builds/Build 2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: b08378bf53706264b8e1e02d83ca8a7d, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 8f70d1dc02adfe34090c501a113606a1, type: 2}
+    - {fileID: 11400000, guid: 57ec7039e6078584ba23d10685238910, type: 2}
